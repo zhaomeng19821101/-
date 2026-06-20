@@ -1,0 +1,105 @@
+{
+  "metadata": {
+    "last_updated": "2026-06-20 09:46:00",
+    "total_news": 5,
+    "sources": ["ESPN", "The Athletic", "Dongqiudi", "Zhibo8", "Tencent Sports"]
+  },
+  "news": [
+    {
+      "team": "巴西",
+      "category": "injury",
+      "title": "巴西内马尔首轮后肌肉疲劳，第2轮对阵海地轮休",
+      "summary": "内马尔在首轮1-1战平伊拉克的比赛中踢满全场，出现轻微肌肉疲劳。主帅为保险起见在第2轮对阵海地时安排其轮休。",
+      "severity": "low",
+      "date": "2026-06-20",
+      "player": "内马尔",
+      "id": 1
+    },
+    {
+      "team": "法国",
+      "category": "news",
+      "title": "法国队更衣室氛围良好，姆巴佩状态正佳",
+      "summary": "法国队在前两轮小组赛取得1胜1平的战绩，姆巴佩在第2轮打进精彩进球。全队士气高涨，更衣室氛围融洽。",
+      "severity": "info",
+      "date": "2026-06-20",
+      "id": 2
+    },
+    {
+      "team": "加拿大",
+      "category": "injury",
+      "title": "加拿大中场科内遭马迪博犯规致胫腓骨骨折，将接受手术并缺席4-5个月",
+      "summary": "在6月19日B组第2轮加拿大6-0大胜卡塔尔的比赛中，第53分钟科内被马迪博严重犯规导致小腿骨折，世界杯之旅提前结束。马迪博被直红罚下（卡塔尔本场第2张红牌）。",
+      "severity": "critical",
+      "date": "2026-06-19",
+      "player": "科内",
+      "id": 3
+    },
+    {
+      "team": "墨西哥",
+      "category": "injury",
+      "title": "墨西哥后卫罗莫在对韩国比赛中轻微拉伤，出战成疑",
+      "summary": "墨西哥1-0战胜韩国的比赛中，打入制胜球的罗莫在第78分钟出现轻微肌肉拉伤，末轮对阵伊拉克能否出战存疑。",
+      "severity": "medium",
+      "date": "2026-06-19",
+      "player": "罗莫",
+      "id": 4
+    },
+    {
+      "team": "阿根廷",
+      "category": "injury",
+      "title": "阿根廷门将马丁内斯训练中轻微扭伤脚踝，预计不影响比赛",
+      "summary": "阿根廷主力门将马丁内斯在训练中出现轻微脚踝扭伤，队医评估为轻度，预计不会影响末轮对阵瑞典的比赛。",
+      "severity": "low",
+      "date": "2026-06-19",
+      "player": "马丁内斯",
+      "id": 5
+    }
+  ],
+  "suspensions": [
+    {
+      "team": "卡塔尔",
+      "player": "霍马姆",
+      "type": "red_card",
+      "reason": "在对阵加拿大的比赛中恶意犯规被直接红牌罚下",
+      "severity": "high",
+      "match_missed": "卡塔尔 vs 伊拉克（第3轮）",
+      "date": "2026-06-19"
+    },
+    {
+      "team": "卡塔尔",
+      "player": "马迪博",
+      "type": "red_card",
+      "reason": "严重犯规导致科内骨折，被VAR确认直红罚下",
+      "severity": "high",
+      "match_missed": "卡塔尔 vs 伊拉克（第3轮）",
+      "date": "2026-06-19"
+    },
+    {
+      "team": "英格兰",
+      "player": "赖斯",
+      "type": "yellow_cards",
+      "reason": "累计2张黄牌，自动停赛1场",
+      "severity": "medium",
+      "match_missed": "英格兰 vs 乌兹别克斯坦（第3轮）",
+      "date": "2026-06-19"
+    },
+    {
+      "team": "日本",
+      "player": "远藤航",
+      "type": "yellow_cards",
+      "reason": "累计2张黄牌，末轮自动停赛",
+      "severity": "medium",
+      "match_missed": "日本 vs 新西兰（第3轮）",
+      "date": "2026-06-20"
+    },
+    {
+      "team": "荷兰",
+      "player": "范迪克",
+      "type": "yellow_cards",
+      "reason": "累计2张黄牌，末轮停赛",
+      "severity": "medium",
+      "match_missed": "荷兰 vs 韩国（第3轮）",
+      "date": "2026-06-19"
+    }
+  ]
+}
